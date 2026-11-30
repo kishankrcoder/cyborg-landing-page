@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CYBORG — Beyond Human Limits. Explore the future of artificial intelligence and robotics.">
+    <title>CYBORG | Beyond Human Limits</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+    <div class="grid-background"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">◈</span> CYBORG<span class="dot">.</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#technology">Technology</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">GET STARTED ↗</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    THE FUTURE IS NOW
+                </div>
+
+                <h1>
+                    BEYOND<br>
+                    HUMAN <span class="gradient-text">LIMITS.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Redefining the boundaries between humans and machines.
+                    Experience the next evolution of artificial intelligence,
+                    robotics and human potential.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#technology" class="primary-btn">
+                        EXPLORE FUTURE <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        DISCOVER MORE
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>99<span>%</span></h3>
+                        <p>PRECISION</p>
+                    </div>
+                    <div>
+                        <h3>24<span>/7</span></h3>
+                        <p>INTELLIGENCE</p>
+                    </div>
+                    <div>
+                        <h3>∞</h3>
+                        <p>POSSIBILITIES</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS + SVG CYBORG ARTWORK -->
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="visual-glow"></div>
+
+                <div class="cyborg-art">
+                    <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#e7faff"/>
+                                <stop offset="40%" stop-color="#628baf"/>
+                                <stop offset="100%" stop-color="#172a43"/>
+                            </linearGradient>
+
+                            <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#152c45"/>
+                                <stop offset="100%" stop-color="#050b18"/>
+                            </linearGradient>
+
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="7" result="blur"/>
+                                <feMerge>
+                                    <feMergeNode in="blur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+
+                        <!-- Neck -->
+                        <path d="M145 350 L145 410 L255 410 L255 350"
+                              fill="url(#metal)" stroke="#4beaff" stroke-width="2"/>
+
+                        <path d="M160 365 L160 395 M240 365 L240 395"
+                              stroke="#27dfff" stroke-width="5"/>
+
+                        <!-- Shoulders -->
+                        <path d="M145 395 L75 425 L45 480 L355 480 L325 425 L255 395 Z"
+                              fill="#122b42" stroke="#45dfff" stroke-width="3"/>
+
+                        <path d="M80 435 L320 435" stroke="#45dfff" stroke-width="3"/>
+                        <path d="M110 455 L290 455" stroke="#287ba9" stroke-width="4"/>
+
+                        <!-- Head -->
+                        <path d="M105 135 Q100 55 200 40 Q300 55 295 135
+                                 L280 305 Q270 365 200 375 Q130 365 120 305 Z"
+                              fill="url(#face)" stroke="url(#metal)" stroke-width="8"/>
+
+                        <!-- Forehead armor -->
+                        <path d="M120 125 Q200 70 280 125 L265 160
+                                 Q200 125 135 160 Z"
+                              fill="#1c3b59" stroke="#56dfff" stroke-width="2"/>
+
+                        <path d="M150 115 L200 88 L250 115"
+                              fill="none" stroke="#40ddff" stroke-width="4"/>
+
+                        <!-- Eyes -->
+                        <path d="M125 190 L185 185 L178 215 L130 222 Z"
+                              fill="#071322" stroke="#40dfff" stroke-width="3"/>
+
+                        <path d="M215 185 L275 190 L270 222 L222 215 Z"
+                              fill="#071322" stroke="#40dfff" stroke-width="3"/>
+
+                        <path d="M140 202 L176 200"
+                              stroke="#00eaff" stroke-width="9" filter="url(#glow)"/>
+
+                        <path d="M224 200 L260 202"
+                              stroke="#00eaff" stroke-width="9" filter="url(#glow)"/>
+
+                        <!-- Nose -->
+                        <path d="M190 200 L180 265 L200 275 L220 265 L210 200"
+                              fill="#19334d" stroke="#4b8cae" stroke-width="2"/>
+
+                        <!-- Mouth -->
+                        <path d="M155 305 L245 305 L235 325 L165 325 Z"
+                              fill="#071322" stroke="#39dfff" stroke-width="3"/>
+
+                        <path d="M170 314 L230 314" stroke="#30cfff" stroke-width="3"/>
+
+                        <!-- Side mechanical details -->
+                        <path d="M105 175 L65 190 L65 285 L115 300"
+                              fill="#193b57" stroke="#48dfff" stroke-width="4"/>
+
+                        <path d="M295 175 L335 190 L335 285 L285 300"
+                              fill="#193b57" stroke="#48dfff" stroke-width="4"/>
+
+                        <circle cx="80" cy="235" r="12" fill="#00dfff" filter="url(#glow)"/>
+                        <circle cx="320" cy="235" r="12" fill="#00dfff" filter="url(#glow)"/>
+
+                        <!-- Facial circuits -->
+                        <path d="M135 240 L155 260 L155 285"
+                              fill="none" stroke="#2cdcff" stroke-width="2"/>
+
+                        <path d="M265 240 L245 260 L245 285"
+                              fill="none" stroke="#2cdcff" stroke-width="2"/>
+
+                        <!-- Decorative forehead light -->
+                        <circle cx="200" cy="150" r="7"
+                                fill="#00f0ff" filter="url(#glow)"/>
+                    </svg>
+                </div>
+
+                <div class="floating-tag tag-top">
+                    <span class="tag-icon">◉</span>
+                    AI SYSTEM ONLINE
+                </div>
+
+                <div class="floating-tag tag-bottom">
+                    <span class="live-dot"></span>
+                    NEURAL NETWORK ACTIVE
+                </div>
+
+                <div class="visual-number">01 / 04</div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span> SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about" id="about">
+
+            <div class="section-heading reveal">
+                <span class="section-label">01 — WHO WE ARE</span>
+                <h2>THE NEXT ERA OF <span class="gradient-text">EVOLUTION.</span></h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-card reveal">
+                    <div class="about-icon">◈</div>
+                    <h3>Human + Machine</h3>
+                    <p>
+                        Bringing human intelligence and advanced machine
+                        capabilities together to create extraordinary possibilities.
+                    </p>
+                </div>
+
+                <div class="about-text reveal">
+                    <h3>We don't follow the future. We create it.</h3>
+                    <p>
+                        CYBORG represents a new vision of technological
+                        evolution. We explore intelligent systems, advanced
+                        robotics and next-generation digital experiences.
+                    </p>
+                    <a href="#technology" class="text-link">EXPLORE OUR VISION ↗</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- TECHNOLOGY SECTION -->
+        <section class="section technology" id="technology">
+
+            <div class="section-heading reveal">
+                <span class="section-label">02 — OUR TECHNOLOGY</span>
+                <h2>ENGINEERED FOR <span class="gradient-text">TOMORROW.</span></h2>
+                <p>Powerful technologies shaping the next generation.</p>
+            </div>
+
+            <div class="tech-grid">
+
+                <div class="tech-card reveal">
+                    <span class="card-number">01</span>
+                    <div class="tech-icon">⌘</div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Intelligent systems that learn, adapt and evolve.</p>
+                    <span class="card-link">DISCOVER MORE ↗</span>
+                </div>
+
+                <div class="tech-card reveal">
+                    <span class="card-number">02</span>
+                    <div class="tech-icon">◉</div>
+                    <h3>Advanced Robotics</h3>
+                    <p>Bridging the gap between digital intelligence and reality.</p>
+                    <span class="card-link">DISCOVER MORE ↗</span>
+                </div>
+
+                <div class="tech-card reveal">
+                    <span class="card-number">03</span>
+                    <div class="tech-icon">⌬</div>
+                    <h3>Neural Networks</h3>
+                    <p>Building smarter connections through intelligent computing.</p>
+                    <span class="card-link">DISCOVER MORE ↗</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="section features" id="features">
+
+            <div class="feature-visual reveal">
+                <div class="feature-circle">
+                    <div class="feature-circle-inner">C</div>
+                </div>
+                <span class="feature-orbit orbit-a"></span>
+                <span class="feature-orbit orbit-b"></span>
+                <span class="feature-orbit orbit-c"></span>
+            </div>
+
+            <div class="feature-content reveal">
+                <span class="section-label">03 — WHY CYBORG</span>
+                <h2>INTELLIGENCE WITHOUT <span class="gradient-text">BOUNDARIES.</span></h2>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span>01</span>
+                        <div>
+                            <h3>Adaptive Intelligence</h3>
+                            <p>Systems that evolve with every interaction.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>02</span>
+                        <div>
+                            <h3>Next-Level Performance</h3>
+                            <p>Advanced computational capabilities.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>03</span>
+                        <div>
+                            <h3>Future-Ready Design</h3>
+                            <p>Built for the challenges of tomorrow.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-section reveal" id="contact">
+            <div class="cta-glow"></div>
+            <span class="section-label">04 — THE FUTURE STARTS HERE</span>
+            <h2>READY TO EVOLVE?</h2>
+            <p>The future belongs to those who dare to create it.</p>
+            <a href="mailto:hello@cyborg.example" class="primary-btn">
+                CONNECT WITH US ↗
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">
+            <span class="logo-icon">◈</span> CYBORG<span class="dot">.</span>
+        </a>
+
+        <p>© 2026 CYBORG. BEYOND HUMAN LIMITS.</p>
+
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
